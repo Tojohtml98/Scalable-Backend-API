@@ -2,3 +2,8 @@ node_modules/
 .env
 *.log
 .DS_Store
+
+# Variables de entorno: nunca al repo (los ejemplos sí)
+.env
+.env.*
+!.env.example
